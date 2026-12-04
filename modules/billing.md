@@ -1,2 +1,2 @@
-- Invoice example: subtotal 100, discount 10, tax 10%.
-- Known defect: 100 + 10 − 10 = 100; tax is applied before the discount.
+- Apply the discount before calculating tax.
+- 100 subtotal − 10 discount + 10% tax = 99; link the regression check.
