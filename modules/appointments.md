@@ -1,0 +1,2 @@
+- Book an appointment for a patient and doctor.
+- Reject a second booking for the same doctor and time.
