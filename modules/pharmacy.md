@@ -1,0 +1,2 @@
+- Add medicine stock and dispense quantities.
+- Reject invalid quantities and dispensing more than available stock.
