@@ -1,0 +1,2 @@
+- Add 10 units; dispense 3; remaining stock is 7.
+- Try to dispense 8 more; reject it without changing stock.
