@@ -1,0 +1,2 @@
+- Input 100, discount 10, tax 10% → invoice 99 (not 100).
+- Reject negative totals and discounts greater than subtotal.
