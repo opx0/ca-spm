@@ -1,0 +1,2 @@
+- Book doctor A at 10:00; booking succeeds.
+- Book doctor A at 10:00 again; reject the conflict.
