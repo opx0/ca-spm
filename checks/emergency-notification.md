@@ -1,0 +1,2 @@
+- Emergency booking → one notification for reception.
+- Routine booking → no notification; never include patient identity.

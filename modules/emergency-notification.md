@@ -1,0 +1,2 @@
+- Emergency booking creates one reception notification.
+- Routine bookings create none; sample notification excludes patient identity.
